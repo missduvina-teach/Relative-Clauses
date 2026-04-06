@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relative Clauses Master | Duvina English</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="card">
+        <div class="header">
+            <h1>Relative Clauses Master 🔗</h1>
+            <p>Complete using: WHO, WHICH/THAT or WHERE</p>
+        </div>
+
+        <div class="level-grid">
+            <button class="level-btn" onclick="startGame('people', this)">👤 People (Who)</button>
+            <button class="level-btn" onclick="startGame('things', this)">📦 Things (Which/That)</button>
+            <button class="level-btn" onclick="startGame('places', this)">📍 Places (Where)</button>
+        </div>
+
+        <div id="game-area" class="hidden">
+            <div id="msg"></div>
+            
+            <div class="flashcard">
+                <div id="visual-icon" class="icon-bg">🌟</div>
+                <div id="sentence-box" class="sentence">Loading exercise...</div>
+            </div>
+
+            <div class="input-group">
+                <label>Relative Pronoun</label>
+                <input type="text" id="iAns" autocomplete="off" placeholder="Who, Which or Where?">
+            </div>
+
+            <button class="main-btn" onclick="check()">CHECK ANSWER</button>
+
+            <div class="footer">
+                <span>Exercises left: <b id="rem">0</b></span>
+                <button class="reset-btn" onclick="location.reload()">🔄 Reset</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

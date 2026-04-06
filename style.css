@@ -1,0 +1,57 @@
+:root { 
+  --p: #FD7622; --s: #9C55D3; --dark: #280644; 
+  --e: #d63031; --success: #00b894; --bg: #f5f6fa; 
+  --subtle-s: #f3eafc; 
+}
+
+.hidden { display: none !important; }
+
+body { 
+  font-family: 'Segoe UI', sans-serif; background: var(--bg); 
+  display: flex; justify-content: center; align-items: center; 
+  min-height: 100vh; margin: 0; padding: 20px; 
+}
+
+.card { 
+  background: white; padding: 30px; border-radius: 30px; 
+  box-shadow: 0 25px 60px rgba(40, 6, 68, 0.15); 
+  width: 100%; max-width: 500px; text-align: center; border-top: 12px solid var(--dark);
+}
+
+.level-grid { 
+  display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; 
+  background: var(--subtle-s); padding: 15px; border-radius: 20px; margin-top: 25px;
+}
+
+.level-btn { 
+  padding: 10px 5px; border: 2px solid var(--s); border-radius: 12px; 
+  background: white; color: var(--s); cursor: pointer; font-weight: 700; font-size: 0.75rem;
+}
+
+.level-btn.active { background: var(--s); color: white; }
+
+.flashcard { 
+  background: white; border: 3px solid var(--subtle-s); border-radius: 25px; 
+  margin: 20px 0; overflow: hidden; 
+}
+
+.icon-bg { background: linear-gradient(135deg, var(--subtle-s), #ffffff); padding: 25px; font-size: 3.5rem; }
+
+.sentence { padding: 20px; font-size: 1.15rem; font-weight: 700; color: var(--dark); line-height: 1.4; }
+
+input { 
+  width: 100%; padding: 15px; margin-top: 8px; border: 3px solid var(--subtle-s); 
+  border-radius: 12px; box-sizing: border-box; font-size: 1rem; outline: none;
+}
+
+input.ok { border-color: var(--success); background: #f0fff4; color: var(--success); }
+input.ko { border-color: var(--e); background: #fff5f5; color: var(--e); }
+
+.main-btn { 
+  width: 100%; padding: 18px; background: var(--p); color: white; 
+  border: none; border-radius: 15px; font-size: 1.1rem; font-weight: 800; cursor: pointer; margin-top: 20px;
+}
+
+#msg { height: 25px; font-weight: 800; margin-bottom: 10px; }
+.footer { margin-top: 20px; display: flex; justify-content: space-between; font-size: 0.8rem; color: #7f8c8d; }
+.reset-btn { background: none; border: 1px solid #ccc; padding: 5px 10px; border-radius: 5px; cursor: pointer; }
